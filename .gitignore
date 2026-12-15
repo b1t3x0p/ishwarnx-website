@@ -1,0 +1,9 @@
+# Unreferenced raw source photos/videos (optimized WebP & 720p MP4 assets live in assets/)
+PHOTOS/
+VIDEOA/
+
+# Local agent skills & OS artifacts
+.agents/
+.DS_Store
+Thumbs.db
+*.log
