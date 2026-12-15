@@ -1,23 +1,27 @@
 :root {
-  /* Authentic Ishwar NX Brand Palette */
+  /* Authentic Ishwar NX Brand Palette — Creamy Champagne & Golden Couture */
   --crimson-royal: #c90e29;
   --crimson-crest: #d8232a;
   --crimson-hover: #a70b22;
   --gold: #eaab1e;
-  --gold-muted: #c89d43;
+  --gold-deep: #946008;
+  --gold-muted: #b8821d;
 
-  --obsidian: #0d3842;
-  --obsidian-soft: #144b58;
-  --ivory: #f5f0e6;
-  --parchment: #ede6d9;
+  --obsidian: #efe0c1;
+  --obsidian-soft: #faf4e8;
+  --header-cream: #fcf8f0;
+  --hero-cream: #f5e9ce;
+  --footer-gold: #e6d4b0;
+  --ivory: #fbf7ee;
+  --parchment: #f3ead7;
 
-  --ink-dark: #191416;
-  --ink-muted: #5a5154;
-  --ink-light: #f5f0e6;
-  --ink-stone: #d5e4e7;
+  --ink-dark: #211713;
+  --ink-muted: #574a43;
+  --ink-light: #211713;
+  --ink-stone: #574a43;
 
-  --line-dark: rgba(245, 240, 230, 0.2);
-  --line-light: rgba(25, 20, 22, 0.13);
+  --line-dark: rgba(148, 96, 8, 0.24);
+  --line-light: rgba(33, 23, 19, 0.14);
 
   --font-display: 'Playfair Display', Georgia, serif;
   --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -33,15 +37,15 @@
 
 html {
   scroll-behavior: smooth;
-  background: var(--obsidian);
-  color: var(--ink-light);
+  background: var(--ivory);
+  color: var(--ink-dark);
   font-family: var(--font-sans);
 }
 
 body {
   margin: 0;
-  background: var(--obsidian);
-  color: var(--ink-light);
+  background: var(--ivory);
+  color: var(--ink-dark);
   overflow-x: hidden;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -119,12 +123,12 @@ button {
 
 /* Subtle Image Loading Placeholder */
 .media-skeleton {
-  background: #164b58;
+  background: #e6d8be;
 }
 
 .section-ivory .media-skeleton,
 .section-parchment .media-skeleton {
-  background: #e5ded0;
+  background: #e9dec8;
 }
 
 .media-skeleton img {
@@ -148,12 +152,12 @@ button {
   transform: translateY(14px);
 }
 
-/* Header — Clean Flat Editorial Bar */
+/* Header — Clean Warm Cream Bar */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: var(--obsidian);
+  background: var(--header-cream);
   border-bottom: 1px solid var(--line-dark);
 }
 
@@ -237,8 +241,8 @@ button {
 
 .main-nav a:hover,
 .main-nav a.is-active {
-  color: var(--ink-light);
-  border-bottom-color: var(--gold);
+  color: var(--ink-dark);
+  border-bottom-color: var(--crimson-royal);
 }
 
 @media (min-width: 1080px) {
@@ -260,7 +264,7 @@ button {
 }
 
 .header-icon-link:hover {
-  color: var(--gold);
+  color: var(--crimson-royal);
 }
 
 @media (min-width: 640px) {
@@ -272,13 +276,13 @@ button {
 .header-phone {
   display: none;
   font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--ink-light);
+  font-weight: 600;
+  color: var(--ink-dark);
   white-space: nowrap;
 }
 
 .header-phone:hover {
-  color: var(--gold);
+  color: var(--crimson-royal);
 }
 
 @media (min-width: 780px) {
@@ -357,7 +361,8 @@ button {
 
 .drawer-socials a {
   font-size: 0.84rem;
-  color: var(--gold);
+  font-weight: 600;
+  color: var(--crimson-royal);
 }
 
 /* Flat Editorial Buttons */
@@ -396,14 +401,15 @@ button {
 }
 
 .btn-gold-outline {
-  background: transparent;
-  border-color: var(--gold-muted);
-  color: var(--ink-light);
+  background: rgba(255, 255, 255, 0.45);
+  border-color: var(--gold-deep);
+  color: var(--ink-dark);
 }
 
 .btn-gold-outline:hover {
-  border-color: var(--gold);
-  color: var(--gold);
+  background: var(--gold-deep);
+  border-color: var(--gold-deep);
+  color: #ffffff;
 }
 
 .btn-gold-dark {
@@ -428,7 +434,7 @@ button {
 }
 
 .section-eyebrow.gold {
-  color: var(--gold);
+  color: var(--gold-deep);
 }
 
 .display-heading {
@@ -489,7 +495,7 @@ button {
 /* 1. HERO — CLEAN CAMPAIGN SPREAD */
 .hero-section {
   padding: 3rem 0 4.5rem;
-  background: var(--obsidian);
+  background: linear-gradient(180deg, #fbf5e7 0%, var(--hero-cream) 100%);
 }
 
 @media (min-width: 1024px) {
@@ -517,9 +523,9 @@ button {
 .hero-eyebrow {
   margin: 0 0 1.25rem;
   font-size: 0.78rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--gold);
+  color: var(--gold-deep);
 }
 
 .hero-title {
@@ -530,13 +536,13 @@ button {
   line-height: 1.08;
   letter-spacing: -0.025em;
   max-width: 14ch;
-  color: var(--ink-light);
+  color: var(--ink-dark);
 }
 
 .hero-title-italic {
   font-style: italic;
   font-weight: 400;
-  color: var(--ivory);
+  color: #9e0b20;
 }
 
 .hero-lead {
@@ -562,7 +568,8 @@ button {
 }
 
 .hero-footnote a {
-  color: var(--ivory);
+  color: var(--ink-dark);
+  font-weight: 600;
   text-decoration: underline;
   text-decoration-color: var(--gold-muted);
   text-underline-offset: 4px;
@@ -583,7 +590,7 @@ button {
   width: 100%;
   aspect-ratio: 9 / 15.5;
   object-fit: cover;
-  background: #08272f;
+  background: #e6d8be;
 }
 
 .cinema-controls {
@@ -599,8 +606,8 @@ button {
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  border: 1px solid rgba(245, 240, 230, 0.35);
-  background: rgba(8, 39, 47, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(33, 23, 19, 0.72);
   color: #ffffff;
   display: inline-flex;
   align-items: center;
@@ -740,8 +747,8 @@ button {
 }
 
 .runway-btn:hover {
-  border-color: var(--gold);
-  color: var(--gold);
+  border-color: var(--gold-deep);
+  color: var(--gold-deep);
 }
 
 .horizontal-viewport {
@@ -803,7 +810,7 @@ button {
   font-size: 0.68rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-deep);
   font-weight: 600;
 }
 
@@ -1193,7 +1200,7 @@ button {
 .reel-frame-box {
   width: min(370px, 100%);
   aspect-ratio: 9 / 15.6;
-  background: #08272f;
+  background: #e6d8be;
   overflow: hidden;
 }
 
@@ -1312,7 +1319,7 @@ button {
 
 .stars-row {
   font-size: 1.05rem;
-  color: var(--gold);
+  color: #c8870a;
   letter-spacing: 0.08em;
 }
 
@@ -1429,7 +1436,7 @@ button {
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  color: var(--gold);
+  color: var(--gold-deep);
   font-weight: 600;
   margin-bottom: 0.2rem;
 }
@@ -1521,7 +1528,7 @@ button {
 }
 
 .form-grid input::placeholder {
-  color: rgba(245, 240, 230, 0.62);
+  color: rgba(87, 74, 67, 0.68);
 }
 
 .form-grid select option {
@@ -1575,7 +1582,7 @@ button {
 .site-footer {
   border-top: 1px solid var(--line-dark);
   padding: 2.5rem 0 5.5rem;
-  background: #08272f;
+  background: var(--footer-gold);
 }
 
 @media (min-width: 768px) {
@@ -1635,11 +1642,12 @@ button {
 }
 
 .footer-nav a {
-  color: rgba(245, 240, 230, 0.86);
+  color: var(--ink-dark);
+  font-weight: 500;
 }
 
 .footer-links a:hover {
-  color: var(--gold);
+  color: var(--crimson-royal);
 }
 
 /* Clean Flat Mobile Bottom Bar */
@@ -1651,7 +1659,8 @@ button {
   z-index: 55;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  background: var(--obsidian);
+  background: var(--header-cream);
+  color: var(--ink-dark);
   border-top: 1px solid var(--line-dark);
 }
 
@@ -1694,7 +1703,7 @@ button {
 .lightbox-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(8, 39, 47, 0.84);
+  background: rgba(33, 23, 19, 0.72);
 }
 
 .lightbox-panel {
@@ -1738,7 +1747,7 @@ button {
 
 .lightbox-media {
   position: relative;
-  background: #092c34;
+  background: #efe3cc;
   max-height: 540px;
 }
 
@@ -1762,8 +1771,8 @@ button {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: 1px solid rgba(245, 240, 230, 0.4);
-  background: rgba(8, 39, 47, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(33, 23, 19, 0.74);
   color: #ffffff;
   display: inline-flex;
   align-items: center;
